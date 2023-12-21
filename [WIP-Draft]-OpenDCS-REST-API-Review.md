@@ -54,6 +54,14 @@ RMA utilized the SonarCloud's analysis tool to offer insight into the maintainab
 
 A first analysis of the code provides a breakdown per Gradle module:
 
+| Module | Lines of Code | Bugs | Vulnerabilities | Code Smells | Security Hotspots | Coverage | Duplications
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| opendcs-rest-api-jetty/src | 640 | 7 | 0 | 183 | 5 | 10.1% | 0.0%
+| opendcs-rest-api/src | 20,332 | 18 | 21 | 4,721 | 17 | 0.1% | 4.4%
+| opendcs-web-client-jetty/src | 200 | 0 | 0 | 98 | 0 | 12.3% | 0.0%
+| opendcs-web-client/src | 49,984 | 136 | 12 | 2,336 | 4 | 1.4% | 2.3%
+
+
 ## OpenAPI/Swagger
 
 The OpenDCS REST API maintains a swagger.json that is manually curated for all OpenAPI documentation. 
@@ -73,4 +81,43 @@ Using Java Util Logging is more maintainable than using System.out.println for s
 
 RMA created a GitHub issue to track switching from programmatic logging configuration to instead use a logging.properties file: https://github.com/opendcs/rest_api/issues/63
 
-RMA created a GitHub issue to track changing System.out calls to use JUL instead: https://github.com/opendcs/rest_api/issues/79LoggingLogging
+RMA created a GitHub issue to track changing System.out calls to use JUL instead: https://github.com/opendcs/rest_api/issues/79LoggingLoggingLines of Code
+Bugs
+Vulnerabilities
+Code Smells
+Security Hotspots
+Coverage
+Duplications
+ opendcs_rest_api
+[opendcs-rest-api-jetty/src](https://sonarcloud.io/code?id=opendcs_rest_api&selected=opendcs_rest_api%3Aopendcs-rest-api-jetty%2Fsrc)
+640
+7
+0
+183
+5
+10.1%
+0.0%
+[opendcs-rest-api/src](https://sonarcloud.io/code?id=opendcs_rest_api&selected=opendcs_rest_api%3Aopendcs-rest-api%2Fsrc)
+20,332
+18
+21
+4,721
+17
+0.1%
+4.4%
+[opendcs-web-client-jetty/src](https://sonarcloud.io/code?id=opendcs_rest_api&selected=opendcs_rest_api%3Aopendcs-web-client-jetty%2Fsrc)
+200
+0
+0
+98
+0
+12.3%
+0.0%
+[opendcs-web-client/src](https://sonarcloud.io/code?id=opendcs_rest_api&selected=opendcs_rest_api%3Aopendcs-web-client%2Fsrc)
+49,984
+136
+12
+2,336
+4
+1.4%
+2.3%
