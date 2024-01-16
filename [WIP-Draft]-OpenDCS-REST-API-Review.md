@@ -116,3 +116,25 @@ RMA created a GitHub issue to track switching from programmatic logging configur
 Using a logging API is more maintainable than using System.out.println for several reasons. Firstly, the API can provide different logging levels (SEVERE, WARNING, INFO, etc.), which allow for more granular control over what information is logged and when. This is not possible with System.out.println, which outputs everything regardless of its importance. Secondly, logging API's support output to different targets, not just the console, but also file systems, sockets, etc., and can be easily configured to change the output target. Logging API's support formatting of log messages, which can make the logs easier to read and parse. Using a logging framework will also improve performance, as they can be configured to log messages asynchronously. On the other hand, using System.out.println can slow down an application because it is a synchronous operation.
 
 The opendcs application is transitioning to using SLF4J as the logging API. This library provides a facade to allow for many different backend logging systems. RMA recommends following the opendcs example and to start using SLF4J while utilizing Java Util Logging for the provided installer. RMA created a GitHub issue to track changing System.out calls to use SLF4J instead: https://github.com/opendcs/rest_api/issues/79
+
+# Security
+
+## Dependency Management
+
+Dependency management has a significant impact on security. In software development, dependencies are external packages or modules that your project relies on. If these dependencies are not properly managed, they can introduce security vulnerabilities into your project. For instance, an outdated dependency may have known security flaws that attackers can exploit. Furthermore, dependencies can have their own dependencies, creating a complex network of packages where a vulnerability in any one of them can put the entire project at risk. Therefore, keeping dependencies up-to-date and regularly checking them for known vulnerabilities is crucial for maintaining the security of your project.
+
+GitHub's Dependabot is a tool that can help you stay on top of security vulnerabilities in your dependencies. Dependabot automatically checks your project's dependencies for known security vulnerabilities and creates pull requests to update them to a secure version. It also supports version updates for dependencies, ensuring that your project is not only secure but also taking advantage of the latest features and improvements in the dependencies you use. This automated process greatly reduces the manual effort required to maintain and secure your project's dependencies.
+
+# Security Analysis
+
+## Static Code Analysis
+
+SonarCloud's security hotspot review process involves a manual review of these identified areas. The tool provides guidance on why the code may be a security risk, what the impact could be, and how to fix it. This helps developers understand the potential issue and make an informed decision about whether it needs to be addressed. 
+
+SonarCloud's rules are designed to detect potential security vulnerabilities in code, and many of these rules are based on standards and recommendations from well-known security organizations such as the Open Web Application Security Project (OWASP), the Common Weakness Enumeration (CWE), and the SysAdmin, Audit, Network, and Security (SANS) Institute. SonarCloud's rules align with the OWASP Top 10, a list of the most critical web application security risks, and can detect common software security weaknesses listed in CWE. Additionally, SonarCloud's rules enforce secure coding practices recommended by SANS, making it a comprehensive tool for maintaining code security.
+
+## OWASP Zap
+
+OWASP ZAP (Zed Attack Proxy) is a powerful tool for security testing of web applications and APIs. One of its features is the ability to import and scan OpenAPI definitions (also known as Swagger definitions). This allows ZAP to understand the structure of your REST API, including the available endpoints, the HTTP methods that can be used with each endpoint, and the expected request and response formats. This information can then be used to automatically generate and send malicious requests to your API to test for common security vulnerabilities.
+
+RMA started an initial implementation of adding the OWASP Zap API scanner to the CI/CD process in PR: https://github.com/opendcs/rest_api/pull/64, but the work could not be completed due to issues with the way the OpenAPI JSON file is manually generated (open issue: https://github.com/opendcs/rest_api/issues/78)
