@@ -20,6 +20,8 @@ RMA recommended creating similar Gradle modules for the REST API and Jetty insta
 
 ## Naming
 
+### Modules
+
 The REST API source code lived at the root level of the code repository while the Web Client code lived under a "web_client" directory. With the addition of the Gradle modules (introduced above) standard naming was needed.
 
 RMA recommended naming the repositories with the "opendcs-" prefix which is standard to other artifacts created under the OpenDCS GitHub organization. The recommended modules were:
@@ -46,6 +48,38 @@ Running static code analysis
 Releasing artifacts for client download
 
 Given HEC's current commitment to migrating their codebase to Java 11, RMA also recommended that CI automation be added for compiling and testing code for multiple versions of Java (8, 11, 17, 21) to ensure compatibility. The source code is targeted for Java 8 given that is the version Corps District T7's use for their Tomcat servers.
+
+### Java packages
+
+The following are the packages for each module in the project: 
+
+* opendcs-rest-api
+  * org.opendcs.odcsapi
+* opendcs-rest-api-jetty
+  * org.opendcs.odcsapi.jetty
+* opendcs-web-client
+  * api
+  * filter
+  * portal
+* opendcs-web-client-jetty
+  * org.opendcs.odcswebclient.jetty
+
+RMA recommends that each jar/war file is bundled with a unique namespace separate from other artifact dependencies. The opendcs repository currently packages with `org.opendcs` which clashes with the `org.opendcs.odcsapi` packaging here. For the time being that clash will likely not cause issues but standardization should occur in order to prevent namespace collision (and allow for JVM indexing optimization).
+
+As far as the current naming that is established, RMA recommends updating to the something like the following in order to standardize across the modules:
+
+* opendcs-rest-api
+  * org.opendcs.rest.api
+* opendcs-rest-api-jetty
+  * org.opendcs.rest.jetty
+* opendcs-web-client
+  * org.opendcs.webclient.api
+  * org.opendcs.webclient.filter
+  * org.opendcs.webclient.portal
+* opendcs-web-client-jetty
+  * org.opendcs.webclient.jetty
+
+Tracked as Issue #<add issue here>
 
 # Maintainability
 ## Static Code Analysis
@@ -81,43 +115,4 @@ Using Java Util Logging is more maintainable than using System.out.println for s
 
 RMA created a GitHub issue to track switching from programmatic logging configuration to instead use a logging.properties file: https://github.com/opendcs/rest_api/issues/63
 
-RMA created a GitHub issue to track changing System.out calls to use JUL instead: https://github.com/opendcs/rest_api/issues/79LoggingLoggingLines of Code
-Bugs
-Vulnerabilities
-Code Smells
-Security Hotspots
-Coverage
-Duplications
- opendcs_rest_api
-[opendcs-rest-api-jetty/src](https://sonarcloud.io/code?id=opendcs_rest_api&selected=opendcs_rest_api%3Aopendcs-rest-api-jetty%2Fsrc)
-640
-7
-0
-183
-5
-10.1%
-0.0%
-[opendcs-rest-api/src](https://sonarcloud.io/code?id=opendcs_rest_api&selected=opendcs_rest_api%3Aopendcs-rest-api%2Fsrc)
-20,332
-18
-21
-4,721
-17
-0.1%
-4.4%
-[opendcs-web-client-jetty/src](https://sonarcloud.io/code?id=opendcs_rest_api&selected=opendcs_rest_api%3Aopendcs-web-client-jetty%2Fsrc)
-200
-0
-0
-98
-0
-12.3%
-0.0%
-[opendcs-web-client/src](https://sonarcloud.io/code?id=opendcs_rest_api&selected=opendcs_rest_api%3Aopendcs-web-client%2Fsrc)
-49,984
-136
-12
-2,336
-4
-1.4%
-2.3%
+RMA created a GitHub issue to track changing System.out calls to use JUL instead: https://github.com/opendcs/rest_api/issues/79
