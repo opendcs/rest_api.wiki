@@ -125,6 +125,8 @@ Dependency management has a significant impact on security. In software developm
 
 GitHub's Dependabot is a tool that can help you stay on top of security vulnerabilities in your dependencies. Dependabot automatically checks your project's dependencies for known security vulnerabilities and creates pull requests to update them to a secure version. It also supports version updates for dependencies, ensuring that your project is not only secure but also taking advantage of the latest features and improvements in the dependencies you use. This automated process greatly reduces the manual effort required to maintain and secure your project's dependencies.
 
+Dependabot was added to the GitHub repository under PR's: https://github.com/opendcs/rest_api/pull/57 and https://github.com/opendcs/rest_api/pull/65
+
 # Security Analysis
 
 ## Static Code Analysis
