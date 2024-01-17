@@ -140,3 +140,10 @@ SonarCloud's rules are designed to detect potential security vulnerabilities in 
 OWASP ZAP (Zed Attack Proxy) is a powerful tool for security testing of web applications and APIs. One of its features is the ability to import and scan OpenAPI definitions (also known as Swagger definitions). This allows ZAP to understand the structure of your REST API, including the available endpoints, the HTTP methods that can be used with each endpoint, and the expected request and response formats. This information can then be used to automatically generate and send malicious requests to your API to test for common security vulnerabilities.
 
 RMA started an initial implementation of adding the OWASP Zap API scanner to the CI/CD process in PR: https://github.com/opendcs/rest_api/pull/64, but the work could not be completed due to issues with the way the OpenAPI JSON file is manually generated (open issue: https://github.com/opendcs/rest_api/issues/78)
+
+## Software Bill of Materials (SBOM)
+RMA recommends deploying a Software Bill of Materials (SBOM) for each of the deployed artifacts. An SBOM is a detailed inventory of all components in a piece of software, including open-source components, third-party components, and direct dependencies. The SBOM provides transparency into the software's components to identify potential security vulnerabilities, licensing issues, and component versions. 
+
+One standard SBOM specification is CycloneDX, which is a lightweight SBOM specification widely used in the software industry. Particularly used for security applications and supply chain component analysis, CycloneDX makes it easy for software tools to generate and consume SBOMs, promoting interoperability and consistency.
+
+RMA has tracked the work for generating and deploying SBOM under issue https://github.com/opendcs/rest_api/issues/41 and under PR: https://github.com/opendcs/rest_api/pull/91.
