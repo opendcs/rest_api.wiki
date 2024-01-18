@@ -12,16 +12,6 @@ A first analysis of the code provides a breakdown per Gradle module:
 | opendcs-web-client-jetty/src | 200 | 0 | 0 | 98 | 0 | 12.3% | 0.0%
 | opendcs-web-client/src | 49,984 | 136 | 12 | 2,336 | 4 | 1.4% | 2.3%
 
-
-## OpenAPI/Swagger
-
-The OpenDCS REST API maintains a swagger.json that is manually curated for all OpenAPI documentation. 
-
-Auto-generating OpenAPI documentation is more maintainable than manually curating a swagger.json file because it reduces the risk of human error and ensures that the documentation stays in sync with the code. When the API changes, the documentation is automatically updated to reflect those changes. This eliminates the need for developers to remember to manually update the swagger.json file every time they make a change to the API, which can be error-prone and time-consuming. Auto-generation also ensures consistency in the documentation, as it follows the same format and conventions based on the code. Overall, it leads to more accurate, up-to-date, and reliable API documentation, improving maintainability and usability for both developers and end-users.
-
-RMA created a GitHub issue to track switching from manual OpenAPI configuration to instead auto-generate the configuration using Java annotations: https://github.com/opendcs/rest_api/issues/78
-
-
 ## Logging
 
 The REST API Jetty installer manually configured the Java Util Logging root logger in order to configure log output to a file. Additionally there are System.out.println calls throughout the codebase that are not logged to the output file as identified through the [Sonar analysis](https://sonarcloud.io/project/issues?impactSoftwareQualities=MAINTAINABILITY&resolved=false&rules=java%3AS106&id=opendcs_rest_api).
