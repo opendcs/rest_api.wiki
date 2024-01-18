@@ -3,7 +3,7 @@
 ## Initial Documentation
 Initial documentation was uploaded to GitHub via an MS Word Document [restapi.docx](https://github.com/opendcs/rest_api/blob/main/doc-source/opendcs-restapi.docx). This document describes how to run the OpenDCS REST API for embedded jetty with descriptions on how to run Apache Ant and Maven tasks in order to build the tarball installation and WAR file respectively. The documentation also included references for authentication and in-depth descriptions of usage of the REST endpoints. There was no documentation included for the OpenDCS web client.
 
-RMA helped to migrate documentation for building and running the application into Markdown format files within the repository in order to keep them updated as the source evolved. This was tracked under Issue https://github.com/opendcs/rest_api/issues/28. RMA also recommends that the REST API endpoint documentation exist within the OpenAPI, coupled with source control and utilizing the existing [OpenDCS  ReadTheDocs](https://opendcs-env.readthedocs.io/en/latest/#) for more verbose documentation detail.
+RMA helped to migrate documentation for building and running the application into Markdown format files within the repository in order to keep them updated as the source evolved. This was tracked under Issue https://github.com/opendcs/rest_api/issues/28. RMA also recommends that the REST API endpoint documentation exist within the OpenAPI, coupled with source control and utilizing the existing [OpenDCS  ReadTheDocs](https://opendcs-env.readthedocs.io/en/latest/#) for more verbose documentation detail. The ReadTheDocs is also a good place to establish documentation for the OpenDCS web client application.
 
 ## OpenAPI/Swagger
 
