@@ -3,4 +3,5 @@ This review covers the OpenDCS REST API, a new project hosted on GitHub under th
 1. [Configuration](https://github.com/opendcs/rest_api/wiki/%5BWIP-Draft%5D-OpenDCS-REST-API-Review-%E2%80%90-Configuration)
 2. [Maintainability](https://github.com/opendcs/rest_api/wiki/%5BWIP-Draft%5D-OpenDCS-REST-API-Review-%E2%80%90-Maintainability)
 3. [Security](https://github.com/opendcs/rest_api/wiki/%5BWIP-Draft%5D-OpenDCS-REST-API-Review-%E2%80%90-Security)
+4. [Documentation](https://github.com/opendcs/rest_api/wiki/%5BWIP-Draft%5D-OpenDCS-REST-API-Review-%E2%80%90-Documentation)
 
