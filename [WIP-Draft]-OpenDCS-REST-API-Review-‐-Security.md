@@ -16,6 +16,8 @@ SonarCloud's security hotspot review process involves a manual review of these i
 
 SonarCloud's rules are designed to detect potential security vulnerabilities in code, and many of these rules are based on standards and recommendations from well-known security organizations such as the Open Web Application Security Project (OWASP), the Common Weakness Enumeration (CWE), and the SysAdmin, Audit, Network, and Security (SANS) Institute. SonarCloud's rules align with the OWASP Top 10, a list of the most critical web application security risks, and can detect common software security weaknesses listed in CWE. Additionally, SonarCloud's rules enforce secure coding practices recommended by SANS, making it a comprehensive tool for maintaining code security.
 
+Code updates performed for fixing security flaws identified by SonarCloud are tracking in the attached PR's in issue: https://github.com/opendcs/rest_api/issues/36.
+
 ## OWASP Zap
 
 OWASP ZAP (Zed Attack Proxy) is a powerful tool for security testing of web applications and APIs. One of its features is the ability to import and scan OpenAPI definitions (also known as Swagger definitions). This allows ZAP to understand the structure of your REST API, including the available endpoints, the HTTP methods that can be used with each endpoint, and the expected request and response formats. This information can then be used to automatically generate and send malicious requests to your API to test for common security vulnerabilities.
