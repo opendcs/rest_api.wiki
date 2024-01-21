@@ -7,7 +7,6 @@ Incorporating both Maven and Ant build scripts for different tasks in a project 
 
 RMA recommended that the build scripts be converted to Gradle and that two separate modules would be created. One that compiled and built the war file, and another that used the first module as a dependency but added in jetty dependencies in order to build a TAR file jetty installer. Installation scripts were added to that second Jetty module. Additionally, Gradle provides extensive plugin support and custom task definitions that will allow for greater support for features like integration testing and docker image creation. 
 
-RMA tracked support of source code refactors and gradle build script generation in issues: https://github.com/opendcs/rest_api/issues/27 and https://github.com/opendcs/rest_api/issues/23
 
 ## Web Client
 
@@ -16,9 +15,6 @@ The OpenDCS Web Client was not configured with any build scripts. Instead, the W
 Manually building artifacts through an IDE like Eclipse can decrease maintainability because it introduces a dependency on the specific IDE and its configuration. This means that any developer who wants to build the project must use the same IDE and have it configured in the same way, which can be difficult to ensure, especially in larger teams or open-source projects. Instead, automated build scripts can be executed regardless of the IDE or development environment and ensure that the build process is consistent and reproducible, which makes the project easier to maintain. Automated build scripts also facilitate continuous integration and deployment, as they can be run automatically by build servers.
 
 RMA recommended creating similar Gradle modules for the REST API and Jetty installer for the same purposes. 
-
-
-## Naming
 
 ### Modules
 
@@ -79,4 +75,5 @@ As far as the current naming that is established, RMA recommends updating to the
 * opendcs-web-client-jetty
   * org.opendcs.webclient.jetty
 
-Tracked as Issue #<add issue here>
+
+RMA tracked support of all source code refactors and gradle build script generation recommendations in issues: https://github.com/opendcs/rest_api/issues/27 and https://github.com/opendcs/rest_api/issues/23 and work was accomplished in the linked PR's.
