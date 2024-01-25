@@ -43,7 +43,7 @@ Packaging WAR and TAR files
 Running static code analysis
 Releasing artifacts for client download
 
-Given HEC's current commitment to migrating their codebase to Java 11, RMA also recommended that CI automation be added for compiling and testing code for multiple versions of Java (8, 11, 17, 21) to ensure compatibility. The source code is targeted for Java 8 given that is the version Corps District T7's use for their Tomcat servers.
+Given HEC's current commitment to migrating their codebase to Java 11, RMA also recommended that CI automation be added for compiling and testing code for multiple versions of Java (8, 11, 17, 21) to ensure compatibility. The source code is targeted for Java 8 given that is the version Corps Districts use for their Tomcat servers.
 
 ### Java packages
 
