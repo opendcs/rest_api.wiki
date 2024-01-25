@@ -6,13 +6,15 @@ Dependency management has a significant impact on security. In software developm
 
 GitHub's Dependabot is a tool that can help you stay on top of security vulnerabilities in your dependencies. Dependabot automatically checks your project's dependencies for known security vulnerabilities and creates pull requests to update them to a secure version. It also supports version updates for dependencies, ensuring that your project is not only secure but also taking advantage of the latest features and improvements in the dependencies you use. This automated process greatly reduces the manual effort required to maintain and secure your project's dependencies. The Dependabot tool not only analyzes dependencies pulled in through gradle's artifact management, but also updates actions defined in the GitHub Actions workflows. This allows both the application and the tools used by the CI/CD process to stay ahead of known security vulnerabilities.
 
+The OpenDCS Rest Api Dependabot is always looking to update dependencies, but in some cases, those dependencies cannot be updated because the project needs to stay within Java 8 compatibility for the short term.  Other than that, RMA and OLAV have updated the dependencies identified by Dependabot.
+
 Dependabot was added to the GitHub repository under PR's: https://github.com/opendcs/rest_api/pull/57 and https://github.com/opendcs/rest_api/pull/65
 
 # Security Analysis
 
 ## Static Code Analysis
 
-SonarCloud's security hotspot review process involves a manual review of these identified areas. The tool provides guidance on why the code may be a security risk, what the impact could be, and how to fix it. This helps developers understand the potential issue and make an informed decision about whether it needs to be addressed. 
+SonarCloud's security hotspot review process involves a manual review of these identified areas. The tool provides guidance on why the code may be a security risk, what the impact could be, and how to fix it. This helps developers understand the potential issue and make an informed decision about whether it needs to be addressed. These security hotspots were the primary targets in the code changes made by OLAV.
 
 SonarCloud's rules are designed to detect potential security vulnerabilities in code, and many of these rules are based on standards and recommendations from well-known security organizations such as the Open Web Application Security Project (OWASP), the Common Weakness Enumeration (CWE), and the SysAdmin, Audit, Network, and Security (SANS) Institute. SonarCloud's rules align with the OWASP Top 10, a list of the most critical web application security risks, and can detect common software security weaknesses listed in CWE. Additionally, SonarCloud's rules enforce secure coding practices recommended by SANS, making it a comprehensive tool for maintaining code security.
 
