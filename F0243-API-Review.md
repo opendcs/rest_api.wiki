@@ -1,4 +1,4 @@
-USACE contracted Resource Management Associates (RMA) and OLAV under W912HQ23F0243 Task 5: OpenDCS API and Web Client Review to perform a review of the OpenDCS REST API and Web Client.
+USACE contracted Resource Management Associates (RMA) and Olav & Co., Inc. (OLAV) under W912HQ23F0243 Task 5: OpenDCS API and Web Client Review to perform a review of the OpenDCS REST API and Web Client.
 
 The OpenDCS REST API is a new project hosted on GitHub under the OpenDCS organization. The evaluation focuses on four critical aspects of software development: Configuration, Maintainability, Security, and Documentation. The aim is to assess the project's structure and configuration, its maintainability in terms of code quality and modularity, the robustness of its security measures, and the quality of its documentation. This review provides insights into the project's current state and offers recommendations for potential improvements.
 
